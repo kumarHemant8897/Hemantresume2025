@@ -94,12 +94,12 @@ export const Hero: React.FC = () => {
           </div>
           
           <div className="w-full md:w-1/2 flex justify-center md:justify-end">
-            <div className="relative max-w-[320px] w-full">
+            <div className="relative max-w-[420px] w-full">
               <div className="aspect-square rounded-full overflow-hidden glow-border relative z-10 animate-float">
                 <img
                   src="https://i.postimg.cc/7ZfMfPdQ/Screenshot-2025-06-01-005140.png"
                   alt="Hemant Kumar"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[50%_10%] md:object-[50%_10%]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-bg-dark/50 to-transparent"></div>
               </div>
